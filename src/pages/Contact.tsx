@@ -20,7 +20,7 @@ const Contact = () => {
         <Layout>
             {/* Hero Section */}
             <section className="relative min-h-[60vh] flex items-center justify-center bg-cover bg-center" 
-                style={{ backgroundImage: "url('/src/assets/villa2/pool.jpeg')" }}>
+                style={{ backgroundImage: "url('/assets/villa2/pool.jpeg')" }}>
                 <HeroImageOverlay placement="center" />
                 <div className="container mx-auto px-4 lg:px-16 relative z-10 text-center">
                     <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4">
