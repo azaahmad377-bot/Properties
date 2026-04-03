@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Home",
+    "properties": "Properties",
+    "services": "Services",
+    "about": "About Us",
+    "testimonials": {
+      "title": "Testimonials",
+      "hero_desc": "Listen to the experiences of our clients who have entrusted their property needs to YuniEstate."
+    },
+    "contact": "Contact",
+    "contactUs": "Contact Us"
+  },
+  "home": {
+    "title": "Find Your Dream Home",
+    "hero_dream": "Dream",
+    "hero_desc": "Discover the perfect property that matches your lifestyle and preferences.",
+    "explore": "Explore Properties",
+    "stats_sold": "Properties Sold",
+    "stats_clients": "Happy Clients",
+    "stats_experience": "Years Experience",
+    "stats_based": "Based in Bali",
+    "stats_location": "Focus Area",
+    "featured_title": "Featured Properties",
+    "premium_selection": "Premium Selection",
+    "view_all": "View All",
+    "cta_title": "Ready to Find Your Dream Property?",
+    "cta_desc": "Contact our expert team now for a free consultation and find the best property that suits your needs.",
+    "why_label": "Why Choose Us",
+    "why_title": "Commitment to Excellence in Every Detail",
+    "why": {
+      "features": {
+        "market": {
+          "title": "Market Expertise",
+          "desc": "Deep understanding of Bali’s real estate trends and prime locations."
+        },
+        "safe": {
+          "title": "Safe & Transparent",
+          "desc": "We ensure every legal and transaction aspect is handled with maximum security."
+        },
+        "personal": {
+          "title": "Personal Service",
+          "desc": "Property recommendations tailored to your unique preferences."
+        }
+      }
+    },
+    "services_label": "What We Offer",
+    "testimonials_label": "Client Stories",
+    "bottom_cta": {
+      "badge": "Free Consultation",
+      "title_line1": "Find Your",
+      "title_line2": "Dream Home in Bali",
+      "description": "Get access to exclusive listings and a free consultation with our real estate experts.",
+      "view_properties": "View Properties",
+      "metrics": {
+        "listing": { "label": "Listings", "value": "Premium" },
+        "response": { "label": "Response", "value": "< 24 Hours" },
+        "area": { "label": "Focus Area", "value": "Bali" }
+      },
+      "newsletter": {
+        "title": "Newsletter",
+        "description": "Get the latest property updates delivered straight to your inbox.",
+        "email_placeholder": "Email Address",
+        "subscribe": "Subscribe"
+      },
+      "benefits": {
+        "price": "Latest prices & promos",
+        "location": "Favorite area updates",
+        "whatsapp": "Quick WhatsApp consult"
+      }
+    }
+  },
+  "properties": {
+    "title": "Properties List",
+    "hero_desc": "Explore our collection of premium properties in strategic locations across Bali.",
+    "filter": "Filter",
+    "filter_all": "All",
+    "filter_type": "Type",
+    "price": "Price",
+    "beds": "Bedrooms",
+    "baths": "Bathrooms",
+    "area": "Area",
+    "no_properties": "No properties found",
+    "search_placeholder": "Search property or location...",
+    "search_button": "Search",
+    "types": {
+      "villa": "Villa",
+      "house": "House"
+    },
+    "status": {
+      "for_sale": "For Sale",
+      "for_rent": "For Rent"
+    },
+    "card_beds": "Beds",
+    "card_baths": "Baths"
+  },
+  "services": {
+    "title": "Our Services",
+    "hero_desc": "Complete solutions for all your property needs, supported by an experienced professional team.",
+    "list": {
+      "buy_sell": {
+        "title": "Buy & Sell Property",
+        "description": "Helping you sell or purchase properties with an easy and transparent process."
+      },
+      "rent": {
+        "title": "Property Rental",
+        "description": "Rental services for both short-term and long-term property needs."
+      },
+      "investment": {
+        "title": "Property Investment",
+        "description": "Property investment consultation to maximize your returns."
+      },
+      "management": {
+        "title": "Property Management",
+        "description": "Professional property management for busy owners."
+      },
+      "valuation": {
+        "title": "Property Valuation",
+        "description": "Accurate property price assessment based on the latest market conditions."
+      },
+      "legal": {
+        "title": "Legal Consultation",
+        "description": "Legal assistance to ensure your property transactions are safe and compliant."
+      }
+    }
+  },
+  "about": {
+    "title": "About Yuni Estate",
+    "description": "We are a leading real estate company with over 5 years of experience serving our clients.",
+    "story_label": "Our Story",
+    "story_heading": "Five Years of Dedication in Real Estate",
+    "story_paragraph1": "The growth of Yuni Estate has been organic and intentional.",
+    "story_paragraph2": "From working independently and building strong personal networks and trusted partnerships, Yuni Estate now operates from its own professional office – a reflection of stability, credibility, and continued growth.",
+    "story_paragraph3": "This evolution was never about size; it has always been about refinement.",
+    "values_label": "Our Values",
+    "values_heading": "The Foundation We Stand On",
+    "values": {
+      "integrity": {
+        "title": "Integrity",
+        "desc": "We are always honest and transparent in every transaction and interaction with our clients."
+      },
+      "care": {
+        "title": "Care",
+        "desc": "Every client is our priority. Your satisfaction is our success."
+      },
+      "professionalism": {
+        "title": "Professionalism",
+        "desc": "We uphold the highest standards of professionalism in every service we provide."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "hero_desc": "Listen to the experiences of our clients who have entrusted their property needs to YuniEstate.",
+    "items": [
+      {
+        "text": "Very professional service that helped me quickly find my dream home."
+      },
+      {
+        "text": "A very responsive team that provided the best property recommendations for my investments."
+      },
+      {
+        "text": "The purchase process was very easy and transparent. Highly recommended!"
+      }
+    ]
+  },
+  "notFound": {
+    "title": "404 - Page Not Found",
+    "description": "Sorry, the page you are looking for was not found.",
+    "back_home": "Back to Home"
+  },
+  "propertiesDetail": {
+    "not_found": "Property Not Found",
+    "back_to_list": "Back to Properties List",
+    "back": "Back",
+    "about_property": "About Property",
+    "photo_gallery": "Photo Gallery",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "features_facilities": "Features & Facilities",
+    "view_all_photos": "Click to view all photos ({{count}})",
+    "contact_agent": "Contact Agent",
+    "schedule_visit": "Schedule Visit",
+    "need_help": "Need Help? Contact us at"
+  },
+  "footer": {
+    "company": "Company",
+    "description": "A trusted company to help you find your dream property. We are committed to delivering the best service with integrity and professionalism.",
+    "about_us": "About Us",
+    "services": "Services",
+    "properties": "Properties",
+    "contact": "Contact",
+    "address": "Jl. Raya Kerobokan No. 123, Bali, 80613",
+    "phone": "+62 000-0000-000",
+    "email": "info@yuniEstate.com",
+    "operational_hours": "Operational Hours",
+    "operational_weekdays": "Monday - Friday: 09:00 - 18:00",
+    "operational_saturday": "Saturday: 10:00 - 16:00",
+    "operational_sunday": "Sunday: By appointment",
+    "follow_us": "Follow Us",
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter"
+    },
+    "copyright": "© 2024 Yuni Estate. All rights reserved."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "hero_desc": "We are ready to help you find your dream property. Contact us through the form below.",
+    "map_title": "Our Location",
+    "map_desc": "Find our Bali office for a more personal property consultation.",
+    "form_name": "Name",
+    "form_email": "Email",
+    "form_phone": "Phone",
+    "form_message": "Message",
+    "form_submit": "Send",
+    "send_message": "Send Message",
+    "contact_info": "Contact Information",
+    "toast_title": "Message Sent",
+    "toast_desc": "Thank you for contacting us!",
+    "address_title": "Address",
+    "address_detail": "Jl. Raya Kerobokan No.123 Bali, 80316",
+    "phone_title": "Phone",
+    "phone_detail": "+62 361 123456",
+    "email_title": "Email",
+    "email_detail": "info@YuniEstate.id",
+    "operational_title": "Operational Hours",
+    "operational_detail": "Monday - Friday: 09:00 - 18:00\nSaturday: 10:00 - 16:00"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "properties": "Properti",
+    "services": "Layanan",
+    "about": "Tentang Kami",
+    "testimonials": {
+      "title": "Testimoni",
+      "hero_desc": "Dengarkan pengalaman klien kami yang telah mempercayakan kebutuhan properti mereka kepada YuniEstate."
+    },
+    "contact": "Kontak",
+    "contactUs": "Hubungi Kami"
+  },
+  "home": {
+    "title": "Temukan Rumah Impian Anda",
+    "hero_dream": "Impian",
+    "hero_desc": "Temukan properti sempurna yang sesuai dengan gaya hidup dan preferensi Anda.",
+    "explore": "Jelajahi Properti",
+    "stats_sold": "Properti Terjual",
+    "stats_clients": "Klien Puas",
+    "stats_experience": "Tahun Pengalaman",
+    "stats_based": "Berbasis di Bali",
+    "stats_location": "Area Fokus",
+    "featured_title": "Properti Unggulan Kami",
+    "premium_selection": "Pilihan Premium",
+    "view_all": "Lihat Semua",
+    "cta_title": "Siap Menemukan Properti Impian Anda?",
+    "cta_desc": "Hubungi tim ahli kami sekarang untuk konsultasi gratis dan temukan properti terbaik yang sesuai dengan kebutuhan Anda.",
+    "why_label": "Mengapa Memilih Kami",
+    "why_title": "Komitmen untuk Kesempurnaan di Setiap Detail",
+    "why": {
+      "features": {
+        "market": {
+          "title": "Pengetahuan Pasar",
+          "desc": "Pemahaman mendalam tentang tren real estat Bali dan lokasi-lokasi utama."
+        },
+        "safe": {
+          "title": "Aman & Transparan",
+          "desc": "Kami memastikan setiap aspek hukum dan transaksi ditangani dengan keamanan maksimal."
+        },
+        "personal": {
+          "title": "Layanan Personal",
+          "desc": "Rekomendasi properti yang disesuaikan berdasarkan preferensi unik Anda."
+        }
+      }
+    },
+    "services_label": "Apa yang Kami Tawarkan",
+    "testimonials_label": "Cerita Klien",
+    "bottom_cta": {
+      "badge": "Konsultasi Gratis",
+      "title_line1": "Temukan Rumah",
+      "title_line2": "Impian di Bali",
+      "description": "Dapatkan akses ke listing properti eksklusif dan konsultasi gratis dengan pakar real estat kami.",
+      "view_properties": "Lihat Properti",
+      "metrics": {
+        "listing": { "label": "Listing", "value": "Premium" },
+        "response": { "label": "Respon", "value": "< 24 Jam" },
+        "area": { "label": "Fokus Area", "value": "Bali" }
+      },
+      "newsletter": {
+        "title": "Newsletter",
+        "description": "Dapatkan update properti terbaru langsung di email Anda.",
+        "email_placeholder": "Alamat Email",
+        "subscribe": "Berlangganan"
+      },
+      "benefits": {
+        "price": "Harga & promo terbaru",
+        "location": "Update lokasi favorit",
+        "whatsapp": "Konsultasi singkat via WA"
+      }
+    }
+  },
+  "properties": {
+    "title": "Daftar Properti",
+    "hero_desc": "Jelajahi koleksi properti premium kami di berbagai lokasi strategis di Bali.",
+    "filter": "Filter",
+    "filter_all": "Semua",
+    "filter_type": "Tipe",
+    "price": "Harga",
+    "beds": "Kamar Tidur",
+    "baths": "Kamar Mandi",
+    "area": "Luas",
+    "no_properties": "Tidak ada properti yang ditemukan",
+    "search_placeholder": "Cari properti atau lokasi...",
+    "search_button": "Cari",
+    "types": {
+      "villa": "Villa",
+      "house": "Rumah"
+    },
+    "status": {
+      "for_sale": "Dijual",
+      "for_rent": "Disewakan"
+    },
+    "card_beds": "Kamar",
+    "card_baths": "K. Mandi"
+  },
+  "services": {
+    "title": "Layanan Kami",
+    "hero_desc": "Solusi lengkap untuk semua kebutuhan properti Anda, didukung oleh tim profesional berpengalaman.",
+    "list": {
+      "buy_sell": {
+        "title": "Jual Beli Properti",
+        "description": "Membantu Anda menjual atau membeli properti dengan proses yang mudah dan transparan."
+      },
+      "rent": {
+        "title": "Sewa Properti",
+        "description": "Layanan penyewaan properti untuk kebutuhan jangka pendek maupun jangka panjang."
+      },
+      "investment": {
+        "title": "Investasi Properti",
+        "description": "Konsultasi investasi properti untuk memaksimalkan return investasi Anda."
+      },
+      "management": {
+        "title": "Manajemen Properti",
+        "description": "Pengelolaan properti profesional untuk pemilik yang sibuk."
+      },
+      "valuation": {
+        "title": "Valuasi Properti",
+        "description": "Penilaian harga properti yang akurat berdasarkan kondisi pasar terkini."
+      },
+      "legal": {
+        "title": "Konsultasi Legal",
+        "description": "Bantuan legal untuk memastikan transaksi properti Anda aman dan sesuai hukum."
+      }
+    }
+  },
+  "about": {
+    "title": "Tentang Yuni Estate",
+    "description": "Kami adalah perusahaan real estate terkemuka dengan pengalaman lebih dari 5 tahun dalam melayani pelanggan terbaik.",
+    "story_label": "Cerita Kami",
+    "story_heading": "Dedikasi 5 Tahun di Industri Properti",
+    "story_paragraph1": "Pertumbuhan Yuni Estate berjalan secara organik dan terencana.",
+    "story_paragraph2": "Berawal dari bekerja secara mandiri, membangun jaringan personal yang kuat dan kemitraan yang terpercaya, Yuni Estate kini beroperasi dari kantor profesionalnya sendiri - sebuah cerminan stabilitas, kredibilitas, dan pertumbuhan berkelanjutan.",
+    "story_paragraph3": "Perjalanan ini bukan tentang menjadi yang terbesar, melainkan tentang menjadi yang paling matang dan dapat dipercaya.",
+    "values_label": "Nilai-Nilai Kami",
+    "values_heading": "Fondasi yang Kami Pegang Teguh",
+    "values": {
+      "integrity": {
+        "title": "Integritas",
+        "desc": "Kami selalu jujur dan transparan dalam setiap transaksi dan interaksi dengan klien."
+      },
+      "care": {
+        "title": "Kepedulian",
+        "desc": "Setiap klien adalah prioritas kami. Kepuasan Anda adalah keberhasilan kami."
+      },
+      "professionalism": {
+        "title": "Profesionalisme",
+        "desc": "Kami menjunjung tinggi standar profesionalisme dalam setiap layanan yang kami berikan."
+      }
+    }
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "hero_desc": "Kami siap membantu Anda menemukan properti impian Anda. Hubungi kami melalui formulir di bawah ini.",
+    "map_title": "Lokasi Kami",
+    "map_desc": "Temukan kantor kami di Bali untuk konsultasi properti yang lebih personal.",
+    "form_name": "Nama",
+    "form_email": "Email",
+    "form_phone": "Telepon",
+    "form_message": "Pesan",
+    "form_submit": "Kirim",
+    "send_message": "Kirim Pesan",
+    "contact_info": "Informasi Kontak",
+    "toast_title": "Pesan Terkirim",
+    "toast_desc": "Terima kasih telah menghubungi kami!",
+    "address_title": "Alamat",
+    "address_detail": "Jl. Raya Kerobokan No.123 Bali, 80316",
+    "phone_title": "Telepon",
+    "phone_detail": "+62 361 123456",
+    "email_title": "Email",
+    "email_detail": "info@YuniEstate.id",
+    "operational_title": "Jam Operasional",
+    "operational_detail": "Senin - Jumat: 09:00 - 18:00\nSabtu: 10:00 - 16:00"
+  },
+  "testimonials": {
+    "title": "Testimoni",
+    "hero_desc": "Dengarkan pengalaman klien kami yang telah mempercayakan kebutuhan properti mereka kepada YuniEstate.",
+    "items": [
+      {
+        "text": "Pelayanan yang sangat profesional dan membantu saya menemukan rumah impian dengan cepat."
+      },
+      {
+        "text": "Tim yang sangat responsif dan memberikan rekomendasi properti terbaik untuk investasi."
+      },
+      {
+        "text": "Proses pembelian sangat mudah dan transparan. Sangat direkomendasikan!"
+      }
+    ]
+  },
+  "notFound": {
+    "title": "404 - Halaman Tidak Ditemukan",
+    "description": "Maaf, halaman yang Anda cari tidak ditemukan.",
+    "back_home": "Kembali ke Beranda"
+  },
+  "propertiesDetail": {
+    "not_found": "Properti Tidak Ditemukan",
+    "back_to_list": "Kembali ke Daftar Properti",
+    "back": "Kembali",
+    "about_property": "Tentang Properti",
+    "photo_gallery": "Galeri Foto",
+    "bedrooms": "Kamar Tidur",
+    "bathrooms": "Kamar Mandi",
+    "features_facilities": "Fitur & Fasilitas",
+    "view_all_photos": "Klik untuk melihat semua foto ({{count}})",
+    "contact_agent": "Hubungi Agen",
+    "schedule_visit": "Jadwalkan Kunjungan",
+    "need_help": "Butuh Bantuan? Hubungi kami di"
+  },
+  "footer": {
+    "company": "Perusahaan",
+    "description": "Perusahaan terpercaya dalam menemukan properti impian. Kami berkomitmen untuk memberikan layanan terbaik dengan integritas dan profesionalisme.",
+    "about_us": "Tentang Kami",
+    "services": "Layanan",
+    "properties": "Properti",
+    "contact": "Kontak",
+    "address": "Jl. Raya Kerobokan No. 123, Bali, 80613",
+    "phone": "+62 000-0000-000",
+    "email": "info@yuniEstate.com",
+    "operational_hours": "Jam Operasional",
+    "operational_weekdays": "Senin - Jumat: 09.00 - 18.00",
+    "operational_saturday": "Sabtu: 10.00 - 16.00",
+    "operational_sunday": "Minggu: Dengan perjanjian",
+    "follow_us": "Ikuti Kami",
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter"
+    },
+    "jam_operasional": "Jam Operasional",
+    "copyright": "© 2024 Yuni Estate. Semua hak dilindungi."
+  }
+}
