@@ -6,7 +6,7 @@
     "about": "Tentang Kami",
     "testimonials": {
       "title": "Testimoni",
-      "hero_desc": "Dengarkan pengalaman klien kami yang telah mempercayakan kebutuhan properti mereka kepada YuniEstate."
+      "hero_desc": "Dengarkan pengalaman klien kami yang telah mempercayakan kebutuhan properti mereka kepada RealEstate."
     },
     "contact": "Kontak",
     "contactUs": "Hubungi Kami"
@@ -125,12 +125,12 @@
     }
   },
   "about": {
-    "title": "Tentang Yuni Estate",
+    "title": "Tentang Real Estate",
     "description": "Kami adalah perusahaan real estate terkemuka dengan pengalaman lebih dari 5 tahun dalam melayani pelanggan terbaik.",
     "story_label": "Cerita Kami",
     "story_heading": "Dedikasi 5 Tahun di Industri Properti",
-    "story_paragraph1": "Pertumbuhan Yuni Estate berjalan secara organik dan terencana.",
-    "story_paragraph2": "Berawal dari bekerja secara mandiri, membangun jaringan personal yang kuat dan kemitraan yang terpercaya, Yuni Estate kini beroperasi dari kantor profesionalnya sendiri - sebuah cerminan stabilitas, kredibilitas, dan pertumbuhan berkelanjutan.",
+    "story_paragraph1": "Pertumbuhan Real Estate berjalan secara organik dan terencana.",
+    "story_paragraph2": "Berawal dari bekerja secara mandiri, membangun jaringan personal yang kuat dan kemitraan yang terpercaya, Real Estate kini beroperasi dari kantor profesionalnya sendiri - sebuah cerminan stabilitas, kredibilitas, dan pertumbuhan berkelanjutan.",
     "story_paragraph3": "Perjalanan ini bukan tentang menjadi yang terbesar, melainkan tentang menjadi yang paling matang dan dapat dipercaya.",
     "values_label": "Nilai-Nilai Kami",
     "values_heading": "Fondasi yang Kami Pegang Teguh",
@@ -168,13 +168,13 @@
     "phone_title": "Telepon",
     "phone_detail": "+62 361 123456",
     "email_title": "Email",
-    "email_detail": "info@YuniEstate.id",
+    "email_detail": "info@RealEstate.id",
     "operational_title": "Jam Operasional",
     "operational_detail": "Senin - Jumat: 09:00 - 18:00\nSabtu: 10:00 - 16:00"
   },
   "testimonials": {
     "title": "Testimoni",
-    "hero_desc": "Dengarkan pengalaman klien kami yang telah mempercayakan kebutuhan properti mereka kepada YuniEstate.",
+    "hero_desc": "Dengarkan pengalaman klien kami yang telah mempercayakan kebutuhan properti mereka kepada RealEstate.",
     "items": [
       {
         "text": "Pelayanan yang sangat profesional dan membantu saya menemukan rumah impian dengan cepat."
@@ -215,7 +215,7 @@
     "contact": "Kontak",
     "address": "Jl. Raya Kerobokan No. 123, Bali, 80613",
     "phone": "+62 000-0000-000",
-    "email": "info@yuniEstate.com",
+    "email": "info@RealEstate.com",
     "operational_hours": "Jam Operasional",
     "operational_weekdays": "Senin - Jumat: 09.00 - 18.00",
     "operational_saturday": "Sabtu: 10.00 - 16.00",
@@ -227,6 +227,6 @@
       "twitter": "Twitter"
     },
     "jam_operasional": "Jam Operasional",
-    "copyright": "© 2024 Yuni Estate. Semua hak dilindungi."
+    "copyright": "© 2024 Real Estate. Semua hak dilindungi."
   }
 }

@@ -6,7 +6,7 @@
     "about": "About Us",
     "testimonials": {
       "title": "Testimonials",
-      "hero_desc": "Listen to the experiences of our clients who have entrusted their property needs to YuniEstate."
+      "hero_desc": "Listen to the experiences of our clients who have entrusted their property needs to RealEstate."
     },
     "contact": "Contact",
     "contactUs": "Contact Us"
@@ -125,12 +125,12 @@
     }
   },
   "about": {
-    "title": "About Yuni Estate",
+    "title": "About Real Estate",
     "description": "We are a leading real estate company with over 5 years of experience serving our clients.",
     "story_label": "Our Story",
     "story_heading": "Five Years of Dedication in Real Estate",
-    "story_paragraph1": "The growth of Yuni Estate has been organic and intentional.",
-    "story_paragraph2": "From working independently and building strong personal networks and trusted partnerships, Yuni Estate now operates from its own professional office – a reflection of stability, credibility, and continued growth.",
+    "story_paragraph1": "The growth of Real Estate has been organic and intentional.",
+    "story_paragraph2": "From working independently and building strong personal networks and trusted partnerships, Real Estate now operates from its own professional office – a reflection of stability, credibility, and continued growth.",
     "story_paragraph3": "This evolution was never about size; it has always been about refinement.",
     "values_label": "Our Values",
     "values_heading": "The Foundation We Stand On",
@@ -151,7 +151,7 @@
   },
   "testimonials": {
     "title": "Testimonials",
-    "hero_desc": "Listen to the experiences of our clients who have entrusted their property needs to YuniEstate.",
+    "hero_desc": "Listen to the experiences of our clients who have entrusted their property needs to RealEstate.",
     "items": [
       {
         "text": "Very professional service that helped me quickly find my dream home."
@@ -192,7 +192,7 @@
     "contact": "Contact",
     "address": "Jl. Raya Kerobokan No. 123, Bali, 80613",
     "phone": "+62 000-0000-000",
-    "email": "info@yuniEstate.com",
+    "email": "info@RealEstate.com",
     "operational_hours": "Operational Hours",
     "operational_weekdays": "Monday - Friday: 09:00 - 18:00",
     "operational_saturday": "Saturday: 10:00 - 16:00",
@@ -203,7 +203,7 @@
       "instagram": "Instagram",
       "twitter": "Twitter"
     },
-    "copyright": "© 2024 Yuni Estate. All rights reserved."
+    "copyright": "© 2024 Real Estate. All rights reserved."
   },
   "contact": {
     "title": "Contact Us",
@@ -224,7 +224,7 @@
     "phone_title": "Phone",
     "phone_detail": "+62 361 123456",
     "email_title": "Email",
-    "email_detail": "info@YuniEstate.id",
+    "email_detail": "info@RealEstate.id",
     "operational_title": "Operational Hours",
     "operational_detail": "Monday - Friday: 09:00 - 18:00\nSaturday: 10:00 - 16:00"
   }
