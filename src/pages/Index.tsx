@@ -19,7 +19,7 @@ const Index = () => {
       <section className="relative min-h-[120vh] flex items-center pt-20">
         <div 
           className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat transition-all duration-1000"
-          style={{ backgroundImage: "url('/public/property.jpg')" }}
+          style={{ backgroundImage: "url('/property.jpg')" }}
         >
           <HeroImageOverlay placement="bottom" />
         </div>
