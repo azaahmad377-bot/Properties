@@ -16,9 +16,9 @@ const Index = () => {
 
   return (
     <Layout>
-      <section className="relative min-h-[120vh] flex items-center pt-20">
+      <section className="relative min-h-svh md:min-h-[120vh] flex items-center pt-20 bg-anakiwa-950">
         <div 
-          className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat transition-all duration-1000"
+          className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
           style={{ backgroundImage: "url('/property.jpg')" }}
         >
           <HeroImageOverlay placement="bottom" />
@@ -81,32 +81,28 @@ const Index = () => {
         {/* Stats Section */}
         <section className="relative -mt-14 md:-mt-16 z-20 px-4 lg:px-16">
           <div className="max-w-6xl mx-auto bg-white/90 backdrop-blur-md rounded-3xl border border-white/70 shadow-xl shadow-black/10">
-            <div className="grid grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-2 lg:grid-cols-4 divide-y divide-white/70 lg:divide-y-0 lg:divide-x lg:divide-white/70">
               {[
                 { label: t("home.stats_sold") || "Properties Sold", value: "250+", icon: CheckCircle },
                 { label: t("home.stats_clients") || "Happy Clients", value: "500+", icon: Users },
                 { label: t("home.stats_experience") || "Years Experience", value: "10+", icon: Award },
-                { label: "", value: t("home.stats_based"), icon: MapPin },
+                { label: t("home.stats_based"), value: "Bali", icon: MapPin },
               ].map((stat, i) => (
                 <div
                   key={i}
-                  className="flex flex-col items-center text-center p-6 md:p-8 lg:p-10 even:border-l even:border-white/70 md:border-l md:border-white/70 first:border-l-0"
+                  className="flex flex-col items-center text-center p-6 md:p-8 lg:p-10"
                 >
-                  <div className="w-12 h-12 md:w-14 md:h-14 bg-regen-st-blue-100 rounded-2xl flex items-center justify-center mb-4">
-                    <stat.icon className="text-anakiwa-900" size={24} />
+                  <div className="w-10 h-10 md:w-14 md:h-14 bg-regen-st-blue-100 rounded-2xl flex items-center justify-center mb-3">
+                    <stat.icon className="text-anakiwa-900" size={20} />
                   </div>
-                  {stat.value && (
-                    <h4
-                      className={`font-black text-anakiwa-900 mb-1 ${
-                        stat.value.length > 5 ? "text-lg" : "text-3xl"
-                      }`}
-                    >
-                      {stat.value}
-                    </h4>
+                  <h4 className="font-black text-anakiwa-900 mb-1 text-2xl md:text-3xl">
+                    {stat.value}
+                  </h4>
+                  {stat.label && (
+                    <p className="text-gray-600 text-[10px] md:text-xs font-bold uppercase tracking-widest leading-tight">
+                      {stat.label}
+                    </p>
                   )}
-                  <p className="text-gray-600 text-[11px] md:text-xs font-bold uppercase tracking-widest">
-                    {stat.label}
-                  </p>
                 </div>
               ))}
             </div>
